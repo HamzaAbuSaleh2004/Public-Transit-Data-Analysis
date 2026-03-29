@@ -1,0 +1,17 @@
+correlations
+Risk_of_Legal_Issues             0.900683
+-Smoking                          0.828160
+Risk_Factor_Score                0.816232
+-Weighted_Stress_Index            0.799064
+Fatigue_pallor                   0.733929
+-increased_personal_expenses      0.698259
+irritable_mood                   0.696026
+-sleeping_habits                  0.692744
+Health Index                     0.681889
+-lying                            0.661503
+-decreased_social_interaction     0.623531
+
+Age
+Marital_Status
+Employment_Status
+Income Leve
